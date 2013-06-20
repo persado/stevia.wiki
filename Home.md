@@ -12,3 +12,5 @@ To use Stevia, when synchronization is complete, add this to your pom.xml:
   <version>0.6.0</version>
 </dependency>
 ```
+
+New topic: [[Adding an optional dependency to your code]]
