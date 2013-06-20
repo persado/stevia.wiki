@@ -45,3 +45,14 @@ Some "tricks of the trade" as seen in the code above:
 * Make sure you're not trying to call an instance method without having an object first; it will definitely fail! On the other hand, calling static methods is easier - one less dynamic call.
 * Prepare to catch all possible exceptions - calling code dynamically like that does not protect you from anything, including code evolution. The other side (the callee) may have just changed the signature of the method, making it totally hidden from you (e.g. added a new parameter, changed name). 
 
+### Wire these together
+So now we have two things - the check to see if the module exists, and the invocation of the respective constructor. Lets wire them together:
+```java
+	if(seleniumServerInClassPath()) {
+		seleniumServerLoadAndStart();
+	} else {
+		LOG.error("Selenium server is not in the classpath, please modify and retry");
+	}
+```
+
+Voila! Selenium RC Server will be available only if you add it in your classpath - not by us adding it in our maven dependencies. Enjoy!
