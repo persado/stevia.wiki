@@ -42,5 +42,6 @@ private void seleniumServerLoadAndStart() {
 
 Some "tricks of the trade" as seen in the code above:
 * Make sure the method you are about to call is not a private one; you can ensure this via calling the 'setAccessible()' method on the Method object you just discovered.
+* Make sure you're not trying to call an instance method without having an object first; it will definitely fail! On the other hand, calling static methods is easier - one less dynamic call.
 * Prepare to catch all possible exceptions - calling code dynamically like that does not protect you from anything, including code evolution. The other side (the callee) may have just changed the signature of the method, making it totally hidden from you (e.g. added a new parameter, changed name). 
 
