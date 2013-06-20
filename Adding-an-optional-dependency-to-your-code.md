@@ -23,21 +23,21 @@ Example: https://github.com/persado/stevia/commit/0535cc892da65b3741645f125ab6b2
 Again, not for the faint-hearted. Process is simple - Get the class you want, decide if you want to call a constructor or method - find the method via reflection (Method class in Java) and add the necessary parameters. See here:
 ```java
 private void seleniumServerLoadAndStart() {
-		try {
-			Class seleniumServerClazz = Class.forName("org.openqa.selenium.server.SeleniumServer");
-			Class remoteControlConfigurationClazz = Class.forName("org.openqa.selenium.server.RemoteControlConfiguration");
-			Object remoteControlConf = remoteControlConfigurationClazz.newInstance();
-			Constructor constructor = seleniumServerClazz.getConstructor(remoteControlConfigurationClazz);
-			constructor.setAccessible(true);
-			Object seleniumServerObj = constructor.newInstance(remoteControlConf);
-			Method startMethod = seleniumServerClazz.getMethod("start");
-			startMethod.invoke(seleniumServerObj);
-			SteviaTestBase.seleniumServer = new Object [] {seleniumServerObj, seleniumServerClazz.getMethod("stop")};
-			isRCStarted=true;
-		} catch (Exception e) {
-			STEVIA_TEST_BASE_LOG.error("Selenium Server cannot be started, the class path does not contain it. Modify your pom.xml to include it",e);
-		}
+	try {
+		Class seleniumServerClazz = Class.forName("org.openqa.selenium.server.SeleniumServer");
+		Class remoteControlConfigurationClazz = Class.forName("org.openqa.selenium.server.RemoteControlConfiguration");
+		Object remoteControlConf = remoteControlConfigurationClazz.newInstance();
+		Constructor constructor = seleniumServerClazz.getConstructor(remoteControlConfigurationClazz);
+		constructor.setAccessible(true);
+		Object seleniumServerObj = constructor.newInstance(remoteControlConf);
+		Method startMethod = seleniumServerClazz.getMethod("start");
+		startMethod.invoke(seleniumServerObj);
+		SteviaTestBase.seleniumServer = new Object [] {seleniumServerObj, seleniumServerClazz.getMethod("stop")};
+		isRCStarted=true;
+	} catch (Exception e) {
+		STEVIA_TEST_BASE_LOG.error("Selenium Server cannot be started, the class path does not contain it. Modify your pom.xml to include it",e);
 	}
+}
 ```
 
 Some "tricks of the trade" as seen in the code above:
