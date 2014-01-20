@@ -27,3 +27,15 @@ The `p:name` argument must be *exactly the same* as the name you use in the test
 
 The `p:className` argument must be a fully-qualified name of a class implementing `WebControllerFactory`. We dynamically instanciate the factory, and using the implemented Factory methods we will configure the bean to launch a new test framework runner. Now that we've covered Selenium and Webdriver, QTP anyone?
 
+####Really now, how does this work??
+
+Well. Spring wizadry aside, we do the following steps:
+* We load and populate a factory registry with the beans you've specified. 
+* At the time of Stevia initialisation, we do the following:
+    + We get the type of driver you want from testng.xml (parameter `driverType`)
+    + We search for a factory in the registry by this name
+    + We get the bean for the driver from spring context by asking the factory "what is the bean name?"
+    + We call the factory with the bean name to do additional configuration (e.g. url, size of window, etc)
+* We give back to Stevia the driver initialised and attached to the testing thread, ready for action.
+
+That's it...
