@@ -74,7 +74,7 @@ We will create a Page Object ([[https://code.google.com/p/selenium/wiki/PageObje
 
 Now, we must include this bean under the test beans of the project in order for them to be available when the Spring Framework will load its application context. We will create and then place a spring context xml with name: “META-INF/spring/test-beans-myProject.xml” under the “src/main/resources” path.
 
-Note: Stevia will search all the xml files which name is matched by this search META-INF/spring/test-beans-*.xml. (Spring <import resource="classpath*:META-INF/spring/test-beans-*.xml" /> directive)
+Note: Stevia will search all the xml files which name is matched by this search expression: META-INF/spring/test-beans-*.xml.
 
 <p align="center"><img src="https://raw.githubusercontent.com/persado/stevia/master/doc/wiki/image007.png"/></p>
 
@@ -82,7 +82,7 @@ On the next step we will be creating a Test Class:”SearchSteviaViaGoogle.java�
 
 <p align="center"><img src="https://raw.githubusercontent.com/persado/stevia/master/doc/wiki/image008.png"/></p>
 
-Moreover, set the class name of our test on the testng.xml and I also the Stevia and HTML Reporter listeners: 
+Moreover, set the class name of our test on the testng.xml and also the Stevia and HTML Reporter listeners: 
 - “TestListener” : provides screenshots in case of test failure,
 - “HTMLReporter” : provides an html report to view the results
 
@@ -90,9 +90,9 @@ Moreover, set the class name of our test on the testng.xml and I also the Stevia
 
 ## Prepare Selenium RC server and run it!
 
-Before starting any tests you must start the RC server, since we've configured the testng.xml to use Selenium RC for launching Firefox. Go to the directory where Selenium RC’s server is located and run the following from a command-line console:
+Before starting any tests you must start the RC server, since we've configured the testng.xml to use Selenium RC for launching Firefox. Go to the directory where Selenium RC’s server (we use Selenium Server standalone, v2.40 - download from [[http://docs.seleniumhq.org/download/]]) is located and run the following from a command-line console:
 
-`# java -jar selenium-server-standalone-2.37.0.jar`
+`java -jar selenium-server-standalone-2.40.0.jar`
 
 Finally, right-click on the project area in Eclipse, select "Run As → Maven Build ... → Goals: clean install" and that's it! You just finished the Quick Start guide!. Do not forget that the Test class included on testng.xml will be executed, and on completion, the html report will look like this:
 
