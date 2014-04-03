@@ -62,4 +62,37 @@ The complete pom.xml (with your additions as above) should be looking like the o
 
 (We're half-way there. Time for a break; continue below with the interesting stuff... `code`.)
 
+Next step is to create the page object which will represent the google home page. (Page Object class will be created under the source folder: src/main/java). Note: Each Page Object class must extend the Stevia  “WebComponent” class. 
 
+<p align="center"><img alt="maven details" src="https://raw.githubusercontent.com/persado/stevia/master/doc/wiki/image005.png"/></p>
+
+We will create a Page Object ([[https://code.google.com/p/selenium/wiki/PageObjects]]) Spring bean with two locators, the google input field and the search button:
+
+<p align="center"><img alt="maven details" src="https://raw.githubusercontent.com/persado/stevia/master/doc/wiki/image006.png"/></p>
+
+Now, we must include this bean under the test beans of the project in order for them to be available when the Spring Framework will load its application context. We will create and then place a spring context xml with name: “META-INF/spring/test-beans-myProject.xml” under the “src/main/resources” path.
+
+Note: Stevia will search all the xml files which name is matched by this search META-INF/spring/test-beans-*.xml. (Spring <import resource="classpath*:META-INF/spring/test-beans-*.xml" /> directive)
+
+<p align="center"><img alt="maven details" src="https://raw.githubusercontent.com/persado/stevia/master/doc/wiki/image007.png"/></p>
+
+On the next step we will be creating a Test Class:”SearchSteviaViaGoogle.java” which will go to the google page and search for Stevia on GitHub, then click the result of google search. Note: My Test class must extend the Stevia class “SteviaTestBase” class which is responsible for initializing Stevia contexts on start and shutting down at the end:
+
+<p align="center"><img alt="maven details" src="https://raw.githubusercontent.com/persado/stevia/master/doc/wiki/image008.png"/></p>
+
+Moreover, set the class name of our test on the testng.xml and I also the Stevia and HTML Reporter listeners: 
+- “TestListener” : provides screenshots in case of test failure,
+- “HTMLReporter” : provides an html report to view the results
+
+<p align="center"><img alt="maven details" src="https://raw.githubusercontent.com/persado/stevia/master/doc/wiki/image009.png"/></p>
+
+Before starting any tests you must start the RC server, since we've configured the testng.xml to use Selenium RC for launching Firefox. Go to the directory where Selenium RC’s server is located and run the following from a command-line console:
+
+`# java -jar selenium-server-standalone-2.37.0.jar`
+
+Finally, right-click on the project area in Eclipse, select "Run As → Maven Build ... → Goals: clean install" and that's it! You just finished the Quick Start guide!. Do not forget that the Test class included on testng.xml will be executed, and on completion, the html report will look like this:
+
+
+<p align="center"><img alt="maven details" src="https://raw.githubusercontent.com/persado/stevia/master/doc/wiki/image010.png"/></p>
+
+The report is "hidden" inside mavens' /target directory. Search in there for "index.html" and you'll find it.
