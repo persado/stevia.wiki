@@ -91,6 +91,7 @@ Moreover, set the class name of our test on the testng.xml and also the Stevia a
 ## Run it!
 
 There is no need to start any selenium RC server, just verify that under your testing.xml you have set:
+
     parameter name="driverType" value="webdriver" 
     parameter name="debugging" value="true"
 
