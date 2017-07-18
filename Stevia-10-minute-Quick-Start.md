@@ -91,8 +91,8 @@ Moreover, set the class name of our test on the testng.xml and also the Stevia a
 ## Run it!
 
 There is no need to start any selenium RC server, just verify that under your testing.xml you have set:
-    <parameter name="driverType" value="webdriver" />
-    <parameter name="debugging" value="true" />
+    parameter name="driverType" value="webdriver" 
+    parameter name="debugging" value="true"
 
 
 Finally, right-click on the project area in Eclipse, select "Run As → Maven Build ... → Goals: clean install" and that's it! You just finished the Quick Start guide!. Do not forget that the Test class included on testng.xml will be executed, and on completion, the html report will look like this:
