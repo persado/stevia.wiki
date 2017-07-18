@@ -88,11 +88,12 @@ Moreover, set the class name of our test on the testng.xml and also the Stevia a
 
 <p align="center"><img src="https://raw.githubusercontent.com/persado/stevia/master/doc/wiki/image009.png"/></p>
 
-## Prepare Selenium RC server and run it!
+## Run it!
 
-Before starting any tests you must start the RC server, since we've configured the testng.xml to use Selenium RC for launching Firefox. Go to the directory where Selenium RC’s server (we use Selenium Server standalone, v2.40 - download from [[http://docs.seleniumhq.org/download/]]) is located and run the following from a command-line console:
+There is no need to start any selenium RC server, just verify that under your testing.xml you have set:
+    <parameter name="driverType" value="webdriver" />
+    <parameter name="debugging" value="true" />
 
-`java -jar selenium-server-standalone-2.40.0.jar`
 
 Finally, right-click on the project area in Eclipse, select "Run As → Maven Build ... → Goals: clean install" and that's it! You just finished the Quick Start guide!. Do not forget that the Test class included on testng.xml will be executed, and on completion, the html report will look like this:
 
