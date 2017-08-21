@@ -96,7 +96,8 @@ There is no need to start any selenium RC server, just verify that under your te
     parameter name="driverType" value="webdriver" 
     parameter name="debugging" value="true"
 
-By default tests run on Firefox browser, in case you need to run it on Chrome, set the value on your testing.xml:
+By default tests run on Firefox browser, you just need to install gekoDriver
+In case you need to run it on Chrome, set the value on your testing.xml:
 
     parameter name="browser" value="chrome"
 
