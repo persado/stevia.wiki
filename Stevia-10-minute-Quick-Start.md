@@ -37,9 +37,9 @@ Now, on the pom.xml you must provide as dependency the Stevia project info and t
 	</repositories>
 	
     <build>
-        <pluginManagement>
-         <plugins>
-	    <plugin>
+         <pluginManagement>
+            <plugins>
+	       <plugin>
 		<groupId>org.apache.maven.plugins</groupId>
 		<artifactId>maven-surefire-plugin</artifactId>
 		<version>2.14</version>
@@ -57,9 +57,9 @@ Now, on the pom.xml you must provide as dependency the Stevia project info and t
 				</configuration>
 			</execution>
 		</executions>
-	</plugin>
-       </pluginManagement>
-    </build>
+	   </plugin>
+        </pluginManagement>
+  </build>
 
 The complete pom.xml (with your additions as above) should be looking like the one below:
 
