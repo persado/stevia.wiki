@@ -97,7 +97,9 @@ There is no need to start any selenium RC server, just verify that under your te
     parameter name="debugging" value="true"
 
 By default tests run on Firefox browser, in case you need to run it on Chrome, set the value on your testing.xml:
+
     parameter name="browser" value="chrome"
+
 Chrome driver also need to be installed
 
 Finally, right-click on the project area in Eclipse, select "Run As → Maven Build ... → Goals: clean install" and that's it! You just finished the Quick Start guide!. Do not forget that the Test class included on testng.xml will be executed, and on completion, the html report will look like this:
