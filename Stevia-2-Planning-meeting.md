@@ -6,8 +6,11 @@ The following targets (milestones) are part of what we call Stevia v2.0
   * Java 8 / lambdas usage or other new features (e.g. nio2)
   * Module and dependencies breakdown which provides a single dependency customised for specific browser; core remains the same
 * Remove Test Frameworks Dependency
+  * Stevia annotations for @TestMethod / @SetupMethod / @TearDownMethod (own testing framework)
+  * Stevia JSON data provider annotation @DataProvider
+  * Stevia Parallel support @ParallelExecution( closeOnExit = true, classes={ }, additionalProperties={} ) 
+  * Stevia context updates to read/support environment
 * Support of external tools for reporting based on JUnit xml reports (e.g. Allure)
 * Support for API testing
 * Stevia API cleanup
 * Mobile testing support
-
