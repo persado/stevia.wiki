@@ -10,8 +10,13 @@ The following targets (milestones) are part of what we call Stevia v2.0
   * Stevia JSON data provider annotation @DataProvider
   * Stevia Parallel support @ParallelExecution( closeOnExit = true, classes={ }, additionalProperties={} ) 
   * Stevia context updates to read/support environment
-   *Stevia Soft Assertions
-* Support of external tools for reporting based on JUnit xml reports (e.g. Allure)
+  * Stevia Soft Assertions
+* Support of external tools for reporting (e.g. Allure)
+  * Text execution listener to produce JUnit-compatible xml files
+  * Screenshot of browser if supported 
 * Support for API testing
+  * Use of a web controller without a browser driver, e.g. WebControllerWithoutBrowser
 * Stevia API cleanup
+  * Remove of methods that are old and not used anymore
 * Mobile testing support
+  * Support for Selenium mobile drivers 
