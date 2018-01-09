@@ -1,10 +1,13 @@
 The following targets (milestones) are part of what we call Stevia v2.0
 
 * Spring 5 / Spring Boot / Java 8+
+  * Spring 5 - update from Spring 3 and xml dependencies to a more consistent Annotations-based config
+  * Spring Boot - auto-configuration support with sane defaults (e.g. Local Firefox by default)
+  * Java 8 / lambdas usage or other new features (e.g. nio2)
+  * Module and dependencies breakdown which provides a single dependency customised for specific browser; core remains the same
 * Remove Test Frameworks Dependency
 * Support of external tools for reporting based on JUnit xml reports (e.g. Allure)
 * Support for API testing
 * Stevia API cleanup
 * Mobile testing support
-
 
