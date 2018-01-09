@@ -10,6 +10,7 @@ The following targets (milestones) are part of what we call Stevia v2.0
   * Stevia JSON data provider annotation @DataProvider
   * Stevia Parallel support @ParallelExecution( closeOnExit = true, classes={ }, additionalProperties={} ) 
   * Stevia context updates to read/support environment
+   *Stevia Soft Assertions
 * Support of external tools for reporting based on JUnit xml reports (e.g. Allure)
 * Support for API testing
 * Stevia API cleanup
