@@ -24,7 +24,7 @@ Now, on the pom.xml you must provide as dependency the Stevia project info and t
 		<dependency>
 			<groupId>com.persado.oss.quality.stevia</groupId>
 			<artifactId>stevia-core</artifactId>
-			<version>0.9.12-SNAPSHOT</version>
+			<version>0.9.12</version>
 		</dependency>
 	</dependencies>
 	
@@ -37,7 +37,6 @@ Now, on the pom.xml you must provide as dependency the Stevia project info and t
 	</repositories>
 	
     <build>
-         <pluginManagement>
             <plugins>
 	       <plugin>
 		<groupId>org.apache.maven.plugins</groupId>
@@ -58,7 +57,7 @@ Now, on the pom.xml you must provide as dependency the Stevia project info and t
 			</execution>
 		</executions>
 	   </plugin>
-        </pluginManagement>
+        </plugins>
   </build>
 
 The complete pom.xml (with your additions as above) should be looking like the one below:
