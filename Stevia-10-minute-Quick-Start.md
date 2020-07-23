@@ -57,7 +57,7 @@ Now, on the pom.xml you must provide as dependency the Stevia project info and t
 
 ## Create the Page Objects and Test code
 
-Next step is to create the page object which will represent the google home page. (Page Object class will be created under the source folder: src/main/java). Note: Each Page Object class must extend the Stevia  “**WebComponent**” class. 
+Next step is to create the page object which will represent the google home page. (Page Object class will be created under the source folder: src/main/java). <br/>**Note**: Each Page Object class must extend the Stevia  “**WebComponent**” class. 
 
 We will create a Page Object ([[https://code.google.com/p/selenium/wiki/PageObjects]]) 
 
@@ -88,9 +88,8 @@ Moreover, set the class name of our test on the testng.xml and also the Stevia a
 
 ## Run it!
 
-There is no need to start any selenium RC server, just verify that under your testing.xml
-
-(located under the 'src/test/java/' path) you have set:
+**Prerequisites**:
+In case you run the test at chrome like the example, ChromeDriver needed to be installed
 
    <parameter name="rcHost" value="localhost"/>
    <parameter name="driverType" value="webdriver"/>
@@ -99,10 +98,14 @@ There is no need to start any selenium RC server, just verify that under your te
    <parameter name="suite.init.context" value="false"/>
 
 
-Tests run on Chrome browser, Chrome driver also need to be installed
-In case tests you need Firefox, install GeckoDriver and change the "browser = firefox".
+In case you need Firefox, install GeckoDriver and change the "browser = firefox".
 
-Finally, right-click on the project area in Eclipse, select "Run As → Maven Build ... → Goals: clean install" and that's it! You just finished the Quick Start guide!. Do not forget that the Test class included on testng.xml will be executed, and on completion, the html report will look like this(under <Project>/target/surefire-reports/html/index.html):
+Finally, right-click on the project area in Eclipse, select "Run As → Maven Build ... → Goals: clean install" and that's it!<br/> You just finished the Quick Start guide!. 
+
+
+## Results!
+
+<br/>Do not forget that the Test class included on testng.xml will be executed, and on completion, the html report will look like this(under <Project>/target/surefire-reports/html/index.html):
 
 
 <p align="center"><img src="https://user-images.githubusercontent.com/6152430/88297252-5f44d380-cd08-11ea-8662-8e0c8c3da4c4.png"/></p>
