@@ -111,7 +111,7 @@ In case you need to run it on Chrome, set the value on your testing.xml:
 
 Chrome driver also need to be installed
 
-Finally, right-click on the project area in Eclipse, select "Run As → Maven Build ... → Goals: clean install" and that's it! You just finished the Quick Start guide!. Do not forget that the Test class included on testng.xml will be executed, and on completion, the html report will look like this:
+Finally, right-click on the project area in Eclipse, select "Run As → Maven Build ... → Goals: clean install" and that's it! You just finished the Quick Start guide!. Do not forget that the Test class included on testng.xml will be executed, and on completion, the html report will look like this(under <Project>/target/surefire-reports/html/index.html:
 
 
 <p align="center"><img src="https://raw.githubusercontent.com/persado/stevia/master/doc/wiki/image010.png"/></p>
