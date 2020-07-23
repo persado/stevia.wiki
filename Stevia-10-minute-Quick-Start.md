@@ -27,7 +27,6 @@ Now, on the pom.xml you must provide as dependency the Stevia project info and t
 			<version>0.9.12</version>
 		</dependency>
 	</dependencies>
-	
 	<repositories>
 		<repository>
 			<id>sonatype-snapshots</id>
