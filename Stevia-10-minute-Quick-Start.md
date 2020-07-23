@@ -61,7 +61,7 @@ Now, on the pom.xml you must provide as dependency the Stevia project info and t
     </build>
 
 
-The complete pom.xml (with your additions as above) should be looking like the one below:
+The complete pom.xml (with your additions as above) should be looking like the one below (versions are diff and are mentioned before):
 
 <p align="center"><img src="https://raw.githubusercontent.com/persado/stevia/master/doc/wiki/image004.png"/></p>
 
