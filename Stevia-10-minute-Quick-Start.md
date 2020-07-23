@@ -104,8 +104,7 @@ Finally, right-click on the project area in Eclipse, select "Run As → Maven Bu
 
 
 ## Results!
-
-<br/>Do not forget that the Test class included on testng.xml will be executed, and on completion, the html report will look like this(under <Project>/target/surefire-reports/html/index.html):
+Do not forget that the Test class included on testng.xml will be executed, and on completion, the html report will look like this(under <Project>/target/surefire-reports/html/index.html):
 
 
 <p align="center"><img src="https://user-images.githubusercontent.com/6152430/88297252-5f44d380-cd08-11ea-8662-8e0c8c3da4c4.png"/></p>
