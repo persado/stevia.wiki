@@ -5,19 +5,10 @@ In this 10-minute guide we will display the setup of a Stevia project, from zero
 2. Familiarity with Java and Spring Framework ([[http://spring.io]])
 3. Familiarity with an IDE (we will use Eclipse Kepler J2EE as an example)
 4. Java version **1.8** 
+5. [TestNG](https://testng.org/)
 
 ## Project basics - create a new project
-In Eclipse, go to the empty area on the left and right-click, select a new Java Project.
-
-<p align="center"><img src="https://raw.githubusercontent.com/persado/stevia/master/doc/wiki/image001.png"/></p>
-
-In the new project created, you should enable the Maven plugin, this is easily done via the right-click context menu, select "Configure -> Convert to Maven project"
-
-<p align="center"><img src="https://raw.githubusercontent.com/persado/stevia/master/doc/wiki/image002.png"/></p>
-
-In the dialog that will be presented, add the Group Id, Artifact Id, version in order to create the pom xml of your maven project:
-
-<p align="center"><img src="https://raw.githubusercontent.com/persado/stevia/master/doc/wiki/image003.png"/></p>
+In IntelliJ, create a new maven project provide groupId / artifactId for your project
 
 Now, on the pom.xml you must provide as dependency the Stevia project info and the sonatype repository in order to be resolved via maven and downloaded. Also, include the surefire plugin in order for the tests to be included on maven execution cycle. See below the three extracts: `dependencies`, `repositories` and within the `build` tag, `plugin` for the surefire plugin:
 
@@ -62,59 +53,58 @@ Now, on the pom.xml you must provide as dependency the Stevia project info and t
     </build>
 
 
-The complete pom.xml (with your additions as above) should be looking like the one below (versions are diff and are mentioned before):
-
-<p align="center"><img src="https://raw.githubusercontent.com/persado/stevia/master/doc/wiki/image004.png"/></p>
-
 (We're half-way there. Time for a break; continue below with the interesting stuff... `code`.)
 
 ## Create the Page Objects and Test code
 
-Next step is to create the page object which will represent the google home page. (Page Object class will be created under the source folder: src/main/java). Note: Each Page Object class must extend the Stevia  “WebComponent” class. 
+Next step is to create the page object which will represent the google home page. (Page Object class will be created under the source folder: src/main/java). Note: Each Page Object class must extend the Stevia  “**WebComponent**” class. 
 
-<p align="center"><img src="https://raw.githubusercontent.com/persado/stevia/master/doc/wiki/image005.png"/></p>
+We will create a Page Object ([[https://code.google.com/p/selenium/wiki/PageObjects]]) 
 
-We will create a Page Object ([[https://code.google.com/p/selenium/wiki/PageObjects]]) Spring bean with two locators, the google input field and the search button:
+Spring bean with two locators, the google input field and the search button:
 
-<p align="center"><img src="https://raw.githubusercontent.com/persado/stevia/master/doc/wiki/image006.png"/></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/6152430/88294235-adf06e80-cd04-11ea-9354-955edd8285dc.png"/></p>
 
-Now, we must include this bean under the test beans of the project in order for them to be available when the Spring Framework will load its application context. We will create and then place a spring context xml with name: “META-INF/spring/test-beans-myProject.xml” under the “src/main/resources” path.
+Now, we must include this bean under the **test beans configuration** of the project in order for them to be available when the Spring Framework will load its application context. 
+We will create and then place a spring context xml with name: **"META-INF/spring/test-beans-myProject.xml"** under the _"src/main/resources"_ path.
+
+**There you should put the class(es) that you need to be initialized**
 
 Note: Stevia will search all the xml files which name is matched by this search expression: META-INF/spring/test-beans-*.xml.
 
-<p align="center"><img src="https://raw.githubusercontent.com/persado/stevia/master/doc/wiki/image007.png"/></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/6152430/88294707-42f36780-cd05-11ea-98c6-9f657ac1e54a.png"/></p>
 
-On the next step we will be creating a Test Class:”SearchSteviaViaGoogle.java” which will go to the google page and search for Stevia on GitHub, then click the result of google search. Note: My Test class must extend the Stevia class “SteviaTestBase” class which is responsible for initializing Stevia contexts on start and shutting down at the end:
+Next step we will be creating a Test Class: "**SearchSteviaViaGoogle.java**" which will go to the google page and search for Stevia on GitHub, then click the result of google search. 
 
-<p align="center"><img src="https://raw.githubusercontent.com/persado/stevia/master/doc/wiki/image008.png"/></p>
+**Note: My Test class must extend the Stevia class "SteviaTestBase" class which is responsible for initializing Stevia contexts on start and shutting down at the end**
+
+<p align="center"><img src="https://user-images.githubusercontent.com/6152430/88295938-bd70b700-cd06-11ea-9034-501c653aafc6.png"/></p>
 
 Moreover, set the class name of our test on the testng.xml and also the Stevia and HTML Reporter listeners: 
-- “TestListener” : provides screenshots in case of test failure,
-- “HTMLReporter” : provides an html report to view the results
+- "**TestListener**" : provides screenshots in case of test failure,
+- "**HTMLReporter**" : provides an html report to view the results
 
-<p align="center"><img src="https://raw.githubusercontent.com/persado/stevia/master/doc/wiki/image009.png"/></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/6152430/88292051-cc089f80-cd01-11ea-8102-368583976d75.png"/></p>
 
 ## Run it!
 
-There is no need to start any selenium RC server, just verify that under your testing.xml(you must created under the 'src/test/java/' path) you have set:
+There is no need to start any selenium RC server, just verify that under your testing.xml
+
+(located under the 'src/test/java/' path) you have set:
 
    <parameter name="rcHost" value="localhost"/>
-   <parameter name="driverType" value="webdriver"/> 
+   <parameter name="driverType" value="webdriver"/>
+   <parameter name="browser" value="chrome" /> 
    <parameter name="debugging" value="true"/>
    <parameter name="suite.init.context" value="false"/>
 
 
-By default tests run on Firefox browser, you just need to install geckoDriver.
-
-In case you need to run it on Chrome, set the value on your testing.xml:
-
-    parameter name="browser" value="chrome"
-
-Chrome driver also need to be installed
+Tests run on Chrome browser, Chrome driver also need to be installed
+In case tests you need Firefox, install GeckoDriver and change the "browser = firefox".
 
 Finally, right-click on the project area in Eclipse, select "Run As → Maven Build ... → Goals: clean install" and that's it! You just finished the Quick Start guide!. Do not forget that the Test class included on testng.xml will be executed, and on completion, the html report will look like this(under <Project>/target/surefire-reports/html/index.html):
 
 
-<p align="center"><img src="https://raw.githubusercontent.com/persado/stevia/master/doc/wiki/image010.png"/></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/6152430/88297252-5f44d380-cd08-11ea-8662-8e0c8c3da4c4.png"/></p>
 
 The report is "hidden" inside mavens' /target directory. Search in there for "index.html" and you'll find it.
