@@ -4,6 +4,7 @@ In this 10-minute guide we will display the setup of a Stevia project, from zero
 1. Basic knowledge of Maven ([[http://maven.apache.org]])
 2. Familiarity with Java and Spring Framework ([[http://spring.io]])
 3. Familiarity with an IDE (we will use Eclipse Kepler J2EE as an example)
+4. Java version **1.8** 
 
 ## Project basics - create a new project
 In Eclipse, go to the empty area on the left and right-click, select a new Java Project.
