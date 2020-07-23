@@ -24,7 +24,7 @@ Now, on the pom.xml you must provide as dependency the Stevia project info and t
 		<dependency>
 			<groupId>com.persado.oss.quality.stevia</groupId>
 			<artifactId>stevia-core</artifactId>
-			<version>0.9.12</version>
+			<version>0.9.22-SNAPSHOT</version>
 		</dependency>
 	</dependencies>
 
