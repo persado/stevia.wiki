@@ -55,8 +55,8 @@ Now, on the pom.xml you must provide as dependency the Stevia project info and t
 					</suiteXmlFiles>
 				</configuration>
 			</execution>
-		</executions>
-	   </plugin>
+		 </executions>
+	     </plugin>
         </plugins>
   </build>
 
