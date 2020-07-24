@@ -4,7 +4,7 @@ In this 10-minute guide we will display the setup of a Stevia project, from zero
 1. Basic knowledge of Maven ([[http://maven.apache.org]])
 2. Familiarity with Java and Spring Framework ([[http://spring.io]])
 3. Familiarity with an IDE (we will use IntelliJ IDEA as an example)
-4. Java version **1.8** 
+4. Java version at least **8** 
 5. [TestNG](https://testng.org/)
 
 ## Project basics - create a new project
@@ -29,8 +29,8 @@ Now, on the pom.xml you must provide as dependency the Stevia project info and t
 	</repositories>
 	
     <build>
-            <plugins>
-	       <plugin>
+        <plugins>
+	     <plugin>
 		<groupId>org.apache.maven.plugins</groupId>
 		<artifactId>maven-surefire-plugin</artifactId>
 		<version>2.14</version>
@@ -61,7 +61,7 @@ Next step is to create the page object which will represent the google home page
 
 We will create a Page Object ([[https://code.google.com/p/selenium/wiki/PageObjects]]) 
 
-Spring bean with two locators, the google input field and the search button:
+Spring bean with two locators, the google input field and the search button and the actions that implement these locators:
 
 <p align="center"><img src="https://user-images.githubusercontent.com/6152430/88294235-adf06e80-cd04-11ea-9354-955edd8285dc.png"/></p>
 
