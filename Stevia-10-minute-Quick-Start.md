@@ -4,7 +4,7 @@ In this 10-minute guide we will display the setup of a Stevia project, from zero
 1. Basic knowledge of Maven ([[http://maven.apache.org]])
 2. Familiarity with Java and Spring Framework ([[http://spring.io]])
 3. Familiarity with an IDE (we will use IntelliJ IDEA as an example)
-4. Tested with Java version **1.8** and **11**
+4. Tested with Java version **8** and **11**
 5. [TestNG](https://testng.org/)
 
 ## Project basics - Creation
