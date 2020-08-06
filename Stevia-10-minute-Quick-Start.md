@@ -84,7 +84,8 @@ Moreover, set the class name of our test on the testng.xml and also the Stevia a
 - "**TestListener**" : provides screenshots in case of test failure,
 - "**HTMLReporter**" : provides an html report to view the results
 
-<p align="center"><img src="https://user-images.githubusercontent.com/6152430/88292051-cc089f80-cd01-11ea-8102-368583976d75.png"/></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/6152430/89506354-a6849700-d7d3-11ea-8d4d-e8ea53e0b101.png"/></p>
+
 
 ## Run it!
 
