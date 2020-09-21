@@ -8,9 +8,9 @@ In this 10-minute guide we will display the setup of a Stevia project, from zero
 5. [TestNG](https://testng.org/)
 
 ## Project basics - Creation
-1. In IntelliJ, create a new maven project provide groupId / artifactId for your project
+In IntelliJ, create a new maven project provide groupId / artifactId for your project
 
-2. Now, on the pom.xml **you must provide as dependency the Stevia project info and the sonatype repository in order to be resolved via maven.** Also, include the surefire plugin in order for the tests to be included on maven execution cycle. See below the three extracts: `dependencies`, `repositories` and within the `build` tag, `plugin` for the surefire plugin:
+Now, on the pom.xml **you must provide as dependency the Stevia project info and the sonatype repository in order to be resolved via maven.** Also, include the surefire plugin in order for the tests to be included on maven execution cycle. See below the three extracts: `dependencies`, `repositories` and within the `build` tag, `plugin` for the surefire plugin:
 
 	<dependencies>
 		<dependency>
