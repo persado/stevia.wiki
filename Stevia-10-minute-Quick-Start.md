@@ -19,14 +19,6 @@ Now, on the pom.xml **you must provide as dependency the Stevia project info and
 			<version>0.9.50</version>
 		</dependency>
 	</dependencies>
-
-	<repositories>
-		<repository>
-			<id>sonatype-snapshots</id>
-			<name>OSS Sonatype Snapshot Repository</name>
-			<url>https://oss.sonatype.org/content/repositories/snapshots</url>
-		</repository>
-	</repositories>
 	
     <build>
         <plugins>
