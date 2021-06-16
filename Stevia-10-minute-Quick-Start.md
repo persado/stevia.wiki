@@ -4,7 +4,7 @@ In this 10-minute guide we will display the setup of a Stevia project, from zero
 1. Basic knowledge of Maven ([[http://maven.apache.org]])
 2. Familiarity with Java and Spring Framework ([[http://spring.io]])
 3. Familiarity with an IDE (we will use IntelliJ IDEA as an example)
-4. Tested with **[Java 8](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html)** - **Spring 3**
+4. Tested with **[Java 11 and more](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html)** - **Spring 3**
 5. [TestNG](https://testng.org/)
 
 ## Project basics - Creation
@@ -16,7 +16,7 @@ Now, on the pom.xml **you must provide as dependency the Stevia project info and
 		<dependency>
 			<groupId>com.persado.oss.quality.stevia</groupId>
 			<artifactId>stevia-core</artifactId>
-			<version>0.9.22-SNAPSHOT</version>
+			<version>0.9.50</version>
 		</dependency>
 	</dependencies>
 
