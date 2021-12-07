@@ -59,7 +59,7 @@ Stevia by default set it to `NORMAL` , Selenium **supports** the following strat
 
 
 
- <br/>and some more exist under the `WebDriverWebController` class  
+ <br/>more combinations exist under the `**WebDriverWebController**` class  
 
 
 
