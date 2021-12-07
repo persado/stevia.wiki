@@ -59,13 +59,12 @@ Stevia by default set it to `NORMAL` , Selenium **supports** the following strat
 
 
 
- <br/>more combinations exist under the `**WebDriverWebController**` class  
-
+ <br/>more combinations exist under the **`WebDriverWebController`** class. 
 
 
 ## Example of Stevia finding relative locator 
 
-For example if you like to find an "a" tag (link) which is **below** SIGN_IN Button and to the **right** of FORGOT LINK
+For example if you like to **find** and **click** an "a" tag (link) which is **below** SIGN_IN Button and to the **right** of FORGOT LINK
 
     controller().findTagBelowElementToTheRightOfElement("a",BUTTON_SIGN_IN.get(),LINK_FORGOT.get()).click();
 
