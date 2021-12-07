@@ -16,12 +16,12 @@ Stevia by default set it to `NORMAL` , Selenium **supports** the following strat
 
 * `none`
 
-    When set to none Selenium WebDriver only waits until the initial page is downloaded.
+    When set to none Selenium WebDriver only waits until the initial page is downloaded. 
 
 
-To Override add to your testNG xml
+ <br/>To Override add to your testNG xml
 
-     <parameter name="loadStrategy" value=“none"/>
+     <parameter name="loadStrategy" value="none"/>
 
 ## **Selenium Relative Locators**
 
@@ -31,35 +31,35 @@ To Override add to your testNG xml
 * toRightOf()
 * near()
 
-Stevia **implements** Relative Locators such as : 
+ <br/>Stevia **implements** Relative Locators such as : 
 
-* Find an element that is at **most 50px away** from the specified element.
+<br/>  * Finds an element that is at **most 50px away** from the specified element.
 
 `public WebElement findTagNearElement(String tag,String nearOfElement)`
 
 
-* Finds WebElement with specific tag which is **left** to specific locator
+ <br/> * Finds WebElement with specific tag which is **left** to specific locator
 
 `public WebElement findTagToTheLeftOfElement(String tag,String leftOfElement)`
 
 
-* Finds WebElement with specific tag which is **right** to specific locator
+ <br/>* Finds WebElement with specific tag which is **right** to specific locator
 
 `public WebElement findTagToTheRightOfElement(String tag,String right OfElement)`
 
 
-* Finds WebElement with specific tag which is **above** specific locator
+ <br/>* Finds WebElement with specific tag which is **above** specific locator
 
 `public WebElement findTagAboveElement(String tag,String aboveOfElement)`
 
 
-* Finds WebElement with specific tag which is **above** specific locator and to the **left** of other locator
+ <br/>* Finds WebElement with specific tag which is **above** specific locator and to the **left** of other locator
 
 `public WebElement findTagAboveElementToTheLeftOfElement(String tag,String aboveOfElement,String leftOfLocator)`
 
 
 
-and some more exist under the `WebDriverWebController` class  
+ <br/>and some more exist under the `WebDriverWebController` class  
 
 
 
