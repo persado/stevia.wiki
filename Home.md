@@ -16,3 +16,4 @@ To use Stevia add this to your pom.xml:
 1. [[Stevia 10 minute Quick-Start]]
 2. [[Adding an optional dependency to your code]]
 3. [[Extending web controller support]]
+4. [Selenium 4 Support](https://github.com/persado/stevia/wiki/Support-selenium-4-new-features)
