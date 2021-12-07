@@ -2,7 +2,7 @@ Stevia new release supports Selenium 4 new **features** such as :
 
 ## Selenium load strategy 
 
-Stevia by default set it to `NORMAL` , Selenium **supports** the following ones:
+Stevia by default set it to `NORMAL` , Selenium **supports** the following strategies :
 
 * `normal`
 
@@ -11,7 +11,8 @@ Stevia by default set it to `NORMAL` , Selenium **supports** the following ones:
 
 * `eager`
 
-This will make Selenium WebDriver to wait until the initial HTML document has been completely  loaded and parsed, and discards loading of stylesheets, images and subframes.
+   This will make Selenium WebDriver to wait until the initial HTML document has been completely  loaded and parsed, and discards loading of 
+   stylesheets, images and subframes.
 
 * `none`
 
