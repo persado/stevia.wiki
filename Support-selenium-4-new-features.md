@@ -63,7 +63,7 @@ Stevia by default set it to `NORMAL` , Selenium **supports** the following strat
 
 
 
-## Example of Stevia finding relative locator : 
+## Example of Stevia finding relative locator 
 
 For example if you like to find an "a" tag (link) which is **below** SIGN_IN Button and to the **right** of FORGOT LINK
 
