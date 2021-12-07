@@ -84,8 +84,8 @@ Overrides the Geolocation Position or Error. Omitting any of the parameters emul
 To set geolocation numbers add to your testNG xml for example: 
 
     <parameter name="location.latitude" value="35.8235"/>
-    <parameter name="location.longitude" value=“-78.8256"/>
-    <parameter name="location.accuracy" value=“100"/>
+    <parameter name="location.longitude" value="-78.8256"/>
+    <parameter name="location.accuracy" value="100"/>
 
 
 ## Simulate Device Dimensions
@@ -102,9 +102,9 @@ Overrides the values of device screen dimensions - pass 0 to disable override
 
 To set device dimension add to your testNG xml for example: 
 
-     <parameter name="device.width" value=“600"/>
-     <parameter name="device.height" value=“800"/>
-     <parameter name="device.scale.factor" value=“50”/>
-     <parameter name=“device.mobile" value=“true"/>
+     <parameter name="device.width" value="600"/>
+     <parameter name="device.height" value="800"/>
+     <parameter name="device.scale.factor" value="50”/>
+     <parameter name="device.mobile" value="true"/>
 
 
