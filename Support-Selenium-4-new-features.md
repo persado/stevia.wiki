@@ -1,6 +1,6 @@
 Stevia new release supports Selenium 4 new **features** such as : 
 
-## Selenium load strategy 
+## Selenium Load Strategy 
 
 Stevia by default set it to `NORMAL` , Selenium **supports** the following strategies :
 
