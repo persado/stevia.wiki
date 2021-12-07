@@ -19,7 +19,7 @@ Stevia by default set it to `NORMAL` , Selenium **supports** the following strat
     When set to none Selenium WebDriver only waits until the initial page is downloaded. 
 
 
- <br/>To Override add to your testNG xml
+ <br/>To override the default value, add to your testNG xml
 
      <parameter name="loadStrategy" value="none"/>
 
