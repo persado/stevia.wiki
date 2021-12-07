@@ -1,6 +1,6 @@
 In this 10-minute guide we will display the setup of a Stevia project, from zero to a complete test execution with a test report. We have tried to make everything as clear-cut as possible, but feel free to contact us if something is not as obvious to you.
 
-### Prerequisites
+## Prerequisites
 1. Basic knowledge of Maven ([[http://maven.apache.org]])
 2. Familiarity with Java and Spring Framework ([[http://spring.io]])
 3. Familiarity with an IDE (we will use IntelliJ IDEA as an example)
