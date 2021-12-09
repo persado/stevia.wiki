@@ -70,7 +70,7 @@ For example if you like to **find** and **click** an "a" tag (link) which is **b
 
 
 
-## Mocking Geolocation - Supported on Chrome Driver
+## Mocking Geolocation - Supported on Local Chrome Driver
 
 Overrides the Geolocation Position or Error. Omitting any of the parameters emulates position unavailable.
 
@@ -88,7 +88,7 @@ To set geolocation numbers add to your testNG xml for example:
     <parameter name="location.accuracy" value="100"/>
 
 
-## Simulate Device Dimensions - Supported on Chrome Driver
+## Simulate Device Dimensions - Supported on Local Chrome Driver
 
 Overrides the values of device screen dimensions - pass 0 to disable override 
 
