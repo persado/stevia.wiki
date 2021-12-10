@@ -1,4 +1,4 @@
-Stevia new release supports Selenium 4 new **features** such as : 
+Stevia v1 new release supports Selenium 4 new **features** such as : 
 
 ## Selenium Load Strategy 
 
